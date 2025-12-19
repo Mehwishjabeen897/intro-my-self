@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>My Internship Introduction</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f0f2f5;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+    }
+    .intro-container {
+        background: #fff;
+        padding: 25px;
+        border-radius: 10px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+        max-width: 500px;
+        width: 90%;
+    }
+    h1 {
+        color: #0a66c2;
+        text-align: center;
+    }
+    p {
+        margin: 10px 0;
+        line-height: 1.5;
+    }
+    .label {
+        font-weight: bold;
+        color: #333;
+    }
+</style>
+</head>
+<body>
+
+<div class="intro-container">
+    <h1>Hi, I’m Mehwish Jabeen 👋</h1>
+    <p><span class="label">University:</span> Virtual University of Pakistan</p>
+    <p><span class="label">Current Semester:</span> 5th Semester</p>
+    <p><span class="label">Tech Interest:</span> UI/UX Design</p>
+    <p><span class="label">Hobbies:</span> Arts & Reading Books</p>
+    <p><span class="label">Goal:</span> To get a job creating UI/UX designs and survey forms for clients at affordable prices</p>
+    <p>Thank you <strong>Internee.pk</strong> for this valuable internship opportunity!</p>
+</div>
+
+</body>
+</html>
